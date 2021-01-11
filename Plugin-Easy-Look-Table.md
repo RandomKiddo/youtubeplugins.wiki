@@ -2,7 +2,7 @@
 
 | Plugin             | Server Host | Version | Multiplayer | Start Command    | Stop Command    | Reload Recommended |
 | ------------------ | ----------- | ------- | ----------- | ---------------- | --------------- | ------------------ |
-| potionrepeater.jar | Bukkit      | 1.16.4  | :x: [NT, T] | /startpotions    | /stoppotions    | :white_check_mark: |
+| potionrepeater.jar | Bukkit      | 1.16.4  | :x: [NT, T] | /startpotions    | /stoppotions    | ✅                 |
 
 **KEY**:
 
