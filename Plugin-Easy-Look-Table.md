@@ -1,1 +1,10 @@
 # Plugin Easy-Look Table
+
+| Plugin             | Server Host | Version | Multiplayer | Start Command    | Stop Command    | Reload Recommended |
+| ------------------ | ----------- | ------- | ----------- | ---------------- | --------------- | ------------------ |
+| potionrepeater.jar | Bukkit      | 1.16.4  | :x: [NT, T] | /startpotions    | /stoppotions    | :white_check_mark: |
+
+**KEY**:
+
+NT: Not Tested <br >
+T: Theoretical; Should Work Theoretically
