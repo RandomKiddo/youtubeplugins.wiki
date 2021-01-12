@@ -22,7 +22,7 @@ Intended Version: 1.16.4 <br>
 Multiplayer: :x: (Untested, Should Work Theoretically) <br>
 Start Command: /startpotions <br>
 StopCommand: /stoppotions <br>
-Reload Recommended Before Start Command: :white_check_mark:
+Reload Recommended Before Start Command: ✅ 
 
 ### Source Code and Jar File Usage Guidelines
 
