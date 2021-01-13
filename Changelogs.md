@@ -2,6 +2,8 @@
 
 | Date     | Description                                                                                                                     |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| 01/13/21 | LICENSE updated, edits to README.md, Liability Warning.md, and more
+|
 | 01/11/21 | Wikis updated, Source Code officially added to repository, plugin layout reorganized, README.md created                         |
 
 
