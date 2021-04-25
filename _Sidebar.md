@@ -1,5 +1,7 @@
 # YouTube Plugins Wiki
 
+- [Home](https://github.com/RandomKiddo/youtubeplugins/wiki)
+
 ___
 
 ### Client-Side Patching
