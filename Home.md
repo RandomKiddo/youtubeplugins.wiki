@@ -7,3 +7,6 @@ Here you can find information regarding client-side issue patching and other que
 *This page is not meant for learning about how to use Github, Bukkit plugins / servers, or bug fixes (Bug fixes can be reported in the `Issues` tab)*
 
 tl; dr -> Find information regarding runtime issues and FAQ here
+
+Some pages to check out:
+- [FAQ](https://github.com/RandomKiddo/youtubeplugins/wiki/FAQ)
