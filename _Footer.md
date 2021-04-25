@@ -1,1 +1,1 @@
-Youtube Plugins is hosted by `Github`, licensed by the `GNU GPLv3 License`, and is created and maintained by `RandomKiddo`
+Youtube Plugins is hosted by `Github`, licensed by the `GNU GPLv3 License`, and is maintained by `RandomKiddo` © 2021
