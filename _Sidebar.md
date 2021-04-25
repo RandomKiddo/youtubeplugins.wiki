@@ -13,6 +13,8 @@ ___
 
 ### Editing
 
+- [Catalog](https://github.com/RandomKiddo/youtubeplugins/wiki/E-Catalog)
+
 ___
 
 ### Other Pages
