@@ -14,6 +14,7 @@ ___
 ### Editing
 
 - [Catalog](https://github.com/RandomKiddo/youtubeplugins/wiki/E-Catalog)
+- [Necessary Changes](https://github.com/RandomKiddo/youtubeplugins/wiki/E-1.0:-Necessary-Changes)
 
 ___
 
