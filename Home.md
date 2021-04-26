@@ -9,3 +9,4 @@ Here you can find information regarding client-side issue patching and other thi
 Some pages to check out:
 - [FAQ](https://github.com/RandomKiddo/youtubeplugins/wiki/FAQ)
 - [Client Side Patching Catalog](https://github.com/RandomKiddo/youtubeplugins/wiki/CSP-Catalog)
+- [Editing Catalog](https://github.com/RandomKiddo/youtubeplugins/wiki/E-Catalog)
